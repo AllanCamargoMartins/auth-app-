@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background-color: #000;
+    color: #fff;
+  }
+
+  body {
+    color: #fff;
+  }
+
+  .min-h-screen,
+  .bg-black,
+  .bg-gray-700,
+  .bg-gray-800,
+  .bg-gray-900,
+  .bg-slate-700,
+  .bg-slate-800,
+  .bg-slate-900 {
+    background-color: #000 !important;
+  }
+
+  .table-white,
+  .table-white th,
+  .table-white td {
+    background-color: #fff !important;
+    color: #000 !important;
+  }
+
+  .table-white thead th {
+    background-color: #f8fafc !important;
+  }
+
+  .table-white tr:hover {
+    background-color: #f8fafc !important;
+  }
+
+  a {
+    color: #3b82f6 !important;
+  }
+
+  a:hover {
+    color: #60a5fa !important;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    background-color: #111;
+    color: #fff;
+    border-color: rgba(255,255,255,0.15);
+  }
+
+  .table-white,
+  .table-white th,
+  .table-white td {
+    background-color: #fff !important;
+    color: #000 !important;
+  }
+
+  .table-white thead th {
+    background-color: #f8fafc !important;
+  }
+
+  .table-white tr:hover {
+    background-color: #f1f5f9 !important;
+  }
+
+  .table-white .border-gray-300,
+  .table-white .border-gray-200,
+  .table-white .border-gray-100 {
+    border-color: rgba(148,163,184,0.3) !important;
+  }
+
+  .text-gray-900,
+  .text-gray-800,
+  .text-gray-700,
+  .text-gray-600,
+  .text-gray-500,
+  .text-gray-400,
+  .text-gray-300 {
+    color: #fff !important;
+  }
+
+  .border-gray-100,
+  .border-gray-200,
+  .border-gray-300,
+  .border-gray-400,
+  .border-gray-500,
+  .border-black,
+  .border-white {
+    border-color: rgba(255,255,255,0.15) !important;
+  }
+
+  .bg-black {
+    background-color: #000 !important;
+  }
+
+  a,
+  label,
+  p,
+  span,
+  div,
+  button,
+  input,
+  textarea,
+  select {
+    color: #fff !important;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    background-color: #111 !important;
+    border-color: rgba(255,255,255,0.15) !important;
+  }
+
+  .shadow-sm,
+  .shadow,
+  .shadow-md,
+  .shadow-lg,
+  .shadow-xl,
+  .shadow-2xl {
+    box-shadow: 0 0 15px rgba(255,255,255,0.05) !important;
+  }
+}
